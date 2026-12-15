@@ -6270,5 +6270,21 @@
     "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3185061",
     "ambito": "Regimental",
     "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+  },
+  {
+    "dataHora": "2026-12-14T18:00",
+    "sequencia": 422,
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/160527",
+    "regime": "Prioridade (Art. 151, II, RICD)",
+    "descricaoTramitacao": "Encerramentos",
+    "codTipoTramitacao": "1244",
+    "descricaoSituacao": "Aguardando Parecer",
+    "codSituacao": 915,
+    "despacho": "Matéria não apreciada em face do encerramento da Ordem do Dia.",
+    "url": null,
+    "ambito": "Regimental",
+    "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
   }
 ]

@@ -1,20 +1,21 @@
 # Radar PL 2338/2023 — Marco Legal da IA no Brasil
 
-> Gerado automaticamente em 2026-12-08T01:20:09.404Z a partir da API de Dados Abertos da Câmara dos Deputados. Não é aconselhamento jurídico.
+> Gerado automaticamente em 2026-12-15T09:31:40.102Z a partir da API de Dados Abertos da Câmara dos Deputados. Não é aconselhamento jurídico.
 
 ## Situação atual
 
 - **Situação:** Aguardando Parecer
-- **Órgão responsável:** MESA
-- **Última movimentação:** 2026-11-13T17:32
-- **Despacho:** Apensação da proposição PL 4302/2026 à proposição PL 1523/2026.
+- **Órgão responsável:** PLEN
+- **Última movimentação:** 2026-12-14T18:00
+- **Despacho:** Matéria não apreciada em face do encerramento da Ordem do Dia.
 
-## Sem novidade
+## 🔔 Movimentações novas desde a última checagem
 
-Nenhuma movimentação nova desde a última checagem.
+- **2026-12-14T18:00** — Encerramentos
 
 ## Últimas movimentações (até 10)
 
+- **2026-12-14T18:00** — Encerramentos
 - **2026-11-13T17:32** — Notificação de Apensação
 - **2026-11-12T10:18** — Notificação de Apensação
 - **2026-11-11T17:56** — Notificação de Apensação
@@ -23,7 +24,6 @@ Nenhuma movimentação nova desde a última checagem.
 - **2026-10-26T17:12** — Notificação de Apensação
 - **2026-09-02T15:06** — Notificação de Apensação
 - **2026-09-01T20:10** — Notificação de Apensação
-- **2026-06-17T19:25** — Notificação de Apensação
 - **2026-06-17T19:25** — Notificação de Apensação
 
 ---
